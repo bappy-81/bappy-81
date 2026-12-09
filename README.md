@@ -1,18 +1,89 @@
-# About Me:
-Hi, I'm **MD. Lemon Islam Bappy**<br>A passionate **Computer Science & Engineering student** at **Bangladesh Army University of Science and Technology (BAUST)**. I enjoy learning new technologies, solving programming problems, and building creative software projects.<br><br>💻 Currently exploring:<br><br>* **C++ & Data Structures**<br>* **Database Management Systems**<br>* **Web Development**<br>* **Software Engineering**<br><br>🚀 Interested in creating smart systems, management software, and real-world problem-solving applications.<br><br>📚 Always learning, improving, and growing as a developer.<br><br>⚡ Goal: To become a skilled software engineer and contribute to innovative tech solutions.<br>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=210&section=header&text=Md.%20Lemon%20Islam%20Bappy&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Undergrad%20%40%20BAUST%20%E2%80%A2%20Full-Stack%2C%20Android%20%26%20AI%20Developer&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
+</div>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Web+Developer+(Laravel+%26+PHP);Android+App+Developer+(Kotlin+%26+Firebase);AI+%26+Systems+Enthusiast+(Python+%26+C%2B%2B);CSE+Student+%40+BAUST%2C+Saidpur%2C+Bangladesh" alt="Typing SVG" />
+</p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](Bv Bappy) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/bv_bappy) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/BAPPY) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Bv bappy) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@bv bappy yt) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mdlemonislambappy@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=flat-square&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat-square&logo=django&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=flat-square&logo=javafx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat-square&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat-square&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat-square&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=bappy-81&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=bappy-81&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=bappy-81&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<p align="center">
+  <a href="mailto:mdlemonislambappy@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/BAPPY">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/bv_bappy">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://github.com/bappy-81?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-16-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=bappy-81&label=Profile%20Views&color=0284C7&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=bappy-81&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+Hi, I'm **Md. Lemon Islam Bappy** — a **Computer Science & Engineering (CSE)** undergraduate at **Bangladesh Army University of Science and Technology (BAUST), Saidpur**. I build practical, user-focused software across **web platforms, Android apps, and AI-powered systems**, backed by strong fundamentals in algorithms, operating systems, computer networks, and compiler design.
+
+- 🎓 **Education:** B.Sc. in Computer Science & Engineering @ **BAUST**
+- 🔭 **Currently Working On:** Full-stack web platforms (`Laravel`), AI search/RAG agents (`Python` + `FastAPI`), and core CS systems (`C++`, `Networking`)
+- 💡 **Interests:** Smart Management Systems, Real-Time Web & Mobile Apps, Applied AI, and Problem Solving
+- 🎯 **Goal:** Engineering reliable, scalable software that solves real-world problems
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| 🚑 **[Unified Emergency Ambulance System (UEAS)](https://github.com/bappy-81/Unified_Ambulance_System)** | Web-based emergency ambulance coordination & live fleet-tracking platform across Bangladesh with 6 role-based workspaces, GPS geolocation, privacy-aware marketplace, and driver verification. | `PHP 8.2` `Laravel 12` `MySQL/SQLite` `Leaflet` `Vite` |
+| 📱 **[EduBond](https://github.com/bappy-81/EduBond)** | Android educational platform bridging students and educators with multi-role authentication, Google Sign-In, interactive cloud quizzes, and real-time academic resource sharing. | `Kotlin` `Jetpack Compose` `Material 3` `Firebase` |
+| 🤖 **[Seba Sohayok (সেবা সহায়ক)](https://github.com/bappy-81/AI-Based-Government-Service-Guide-for-Bangladesh)** | Goal-based conversational AI assistant for Bangladesh Passport & Driving Licence guidance using zero-hallucination verbatim RAG retrieval, slot clarification, and bilingual (`bn`/`en`) support. | `Python` `FastAPI` `Gemini LLM` `Vector RAG` |
+| 🏫 **[BAUST Routine & Room Management](https://github.com/bappy-81/BAUST-Routine-and-Room-Management-System-2.0)** &nbsp;([v1.0](https://github.com/bappy-81/BAUST-Routine-and-Room-Management-System)) | Academic class routine and classroom scheduling systems built to streamline university timetable and room allocation workflows. | `Kotlin` `Gradle` `Java` `SQLite` |
+
+---
+
+## 🧠 CS Engineering, AI & Problem Solving
+
+| Area | Repositories | Highlights | Stack |
+| :--- | :--- | :--- | :--- |
+| **Artificial Intelligence** | [`AI-Search-Agents-and-CSP`](https://github.com/bappy-81/AI-Search-Agents-and-CSP) | Intelligent GridWorld agents, BFS/DFS/UCS/IDDFS, A\*/IDA\*/SMA\*, Minimax + Alpha-Beta Pruning, CSP Sudoku | `Python` |
+| **Operating Systems** | [`Operating_System-`](https://github.com/bappy-81/Operating_System-) | Linux shell scripting, CPU scheduling (FCFS, SJF, SRTF, RR), memory & disk scheduling, threads | `C++` `Bash` |
+| **Computer Networks** | [`Cisco_Packet_Tracer_Works`](https://github.com/bappy-81/Cisco_Packet_Tracer_Works) | Star, Ring & Tree topologies, multi-router static & default WAN routing simulations | `Packet Tracer` |
+| **Systems & Compilers** | [`Compiler`](https://github.com/bappy-81/Compiler) • [`Assembly_Codes`](https://github.com/bappy-81/Assembly_Codes) | Compiler design lab exercises and low-level 8086 assembly algorithms | `C` `Assembly` |
+| **DSA & Competitive Coding** | [`DSA-I`](https://github.com/bappy-81/DSA-I-all-Codes) • [`DSA-II`](https://github.com/bappy-81/DSA-II-all-Codes) • [`Problem-Solving`](https://github.com/bappy-81/Problem-Solving) • [`C++`](https://github.com/bappy-81/CPP-Codes) • [`C`](https://github.com/bappy-81/C-Codes) | Data structures, algorithms (including S-DES), OOP, and competitive programming practice | `C` `C++` |
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,kotlin,python,php,laravel,fastapi,django,html,css,js,mysql,sqlite,firebase,androidstudio,git,github,linux,bash,gradle,figma,vscode&perline=12" alt="Tech Stack Icons" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
+  <img src="https://img.shields.io/badge/JavaFX-FF0000?style=flat-square&logo=openjdk&logoColor=white" alt="JavaFX" />
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.shion.dev/api?username=bappy-81&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=bappy-81&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=bappy-81&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=110&section=footer" width="100%" alt="Footer Banner" />
+</div>
