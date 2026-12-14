@@ -26,7 +26,7 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Md. Lemon Islam Bappy** — a **Computer Science & Engineering (CSE)** undergraduate at **Bangladesh Army University of Science and Technology (BAUST), Saidpur**. I build practical, user-focused software across **web platforms, Android apps, and AI-powered systems**, backed by strong fundamentals in algorithms, operating systems, computer networks, and compiler design.
+Hi, I'm **Md. Lemon Islam Bappy**  a **Computer Science & Engineering (CSE)** undergraduate at **Bangladesh Army University of Science and Technology (BAUST), Saidpur**. I build practical, user-focused software across **web platforms, Android apps, and AI-powered systems**, backed by strong fundamentals in algorithms, operating systems, computer networks, and compiler design.
 
 - 🎓 **Education:** B.Sc. in Computer Science & Engineering @ **BAUST**
 - 🔭 **Currently Working On:** Full-stack web platforms (`Laravel`), AI search/RAG agents (`Python` + `FastAPI`), and core CS systems (`C++`, `Networking`)
